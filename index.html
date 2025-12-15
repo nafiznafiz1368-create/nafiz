@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Muhammad Nafiz</title>
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+    /* RESET DAN FONT */
+body {
+    background: linear-gradient(135deg, #f0f4f8 0%, #c8d8e8 100%); /* Latar belakang Blue/White */
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+/* KARTU UTAMA */
+.card-container {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    padding: 40px 30px;
+    width: 100%;
+    max-width: 380px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* FOTO PROFIL */
+.profile-pic-wrapper {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #4a90e2; /* Border Biru */
+    box-shadow: 0 0 15px rgba(74, 144, 226, 0.5);
+}
+
+.profile-pic {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease-in-out; /* Transisi untuk efek bergerak */
+}
+
+/* Efek Bergerak/Dinamis pada Foto Profil (saat di-hover) */
+.profile-pic:hover {
+    transform: scale(1.05) rotate(2deg); 
+}
+
+/* NAMA */
+.name {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #333;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+/* TOMBOL LINK */
+.links-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.link-button {
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease; /* Transisi untuk semua tombol */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.link-button i {
+    margin-right: 10px;
+    font-size: 1.1rem;
+}
+
+/* Styling Khusus Tombol (Blue/White Modern) */
+.instagram-btn {
+    background-color: #4a90e2; /* Biru Primer */
+    color: white;
+}
+
+.edukasi-btn-1, .edukasi-btn-2 {
+    background-color: #ffffff;
+    color: #4a90e2;
+    border: 2px solid #4a90e2;
+}
+
+/* Efek Bergerak/Dinamis pada Tombol (saat di-hover) */
+.link-button:hover {
+    transform: translateY(-3px); /* Bergerak sedikit ke atas */
+    box-shadow: 0 8px 15px rgba(74, 144, 226, 0.4);
+}
+
+/* Hover Instagram */
+.instagram-btn:hover {
+    background-color: #357bd1; 
+}
+
+/* Hover Edukasi */
+.edukasi-btn-1:hover, .edukasi-btn-2:hover {
+    background-color: #4a90e2; 
+    color: white;
+}
+
+
+/* KUTIPAN */
+.quote-container {
+    margin-top: 20px;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+.quote {
+    font-style: italic;
+    color: #555;
+    font-size: 0.95rem;
+    margin-bottom: 5px;
+}
+
+.author {
+    font-weight: 600;
+    color: #4a90e2;
+    font-size: 0.85rem;
+}
+        /* CSS akan dimasukkan di sini */
+    </style>
+</head>
+<body>
+
+    <div class="card-container">
+
+        <div class="profile-pic-wrapper">
+            <img src="fzz.jpg" alt="Foto Profil Muhammad Nafiz" class="profile-pic" id="profileImage">
+        </div>
+
+        <h1 class="name">MUHAMMAD NAFIZ</h1>
+
+        <div class="links-container">
+            
+            <a href="https://www.instagram.com/_muhammadnafiz2?igsh=MTI2ZWcxZjlhOHVkNg==" target="_blank" class="link-button instagram-btn">
+                <i class="fab fa-instagram"></i> Instagram
+            </a>
+
+            <a href="https://www.instagram.com/reel/DSIGXRgiFEe/?igsh=dHNjMGxmNGlweTF1" target="_blank" class="link-button edukasi-btn-1">
+                <i class="fa-solid fa-feather"></i> Edukasi (Link 1)
+            </a>
+
+            <a href="https://www.instagram.com/reel/DQeAFJaCNKc/?igsh=MXhwbnM4eXo4ZXg5cQ==" target="_blank" class="link-button edukasi-btn-2">
+                <i class="fa-solid fa-book-open"></i> Edukasi (Link 2)
+            </a>
+            
+        </div>
+        
+        <div class="quote-container">
+            <p class="quote">"Work hard in silence. Let your success be your noise"</p>
+            <p class="author">- Muhammad Nafiz</p>
+        </div>
+
+    </div>
+
+    </body>
+</html>
